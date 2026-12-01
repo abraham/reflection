@@ -59,7 +59,7 @@
     "@types/node": "^22.20.5",
     "eslint": "^10.0.0",
     "pkg-ok": "^5.0.0",
-    "prettier": "3.9.10",
+    "prettier": "3.10.1",
     "rimraf": "^6.0.1",
     "rollup": "^4.0.0",
     "typescript": "^6.0.3",
