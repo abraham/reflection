@@ -61,7 +61,7 @@
     "pkg-ok": "^5.0.0",
     "prettier": "3.10.1",
     "rimraf": "^6.0.1",
-    "rollup": "^4.0.0",
+    "rollup": "^5.2.1",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.56.0"
   }
